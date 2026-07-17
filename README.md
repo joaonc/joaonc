@@ -1,14 +1,30 @@
-<p align="center">
-  <a href="https://github.com/joaonc">
-    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=2ea043&fontSize=54&height=90&width=858&text=Senior%20Software%20Engineer" alt="Senior Software Engineer" />
-  </a>
+<p align="center">   
+  <a href="https://github.com/joaonc">     
+    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=2ea043&fontSize=54&height=90&width=858&text=Senior%20Software%20Engineer" alt="Senior Software Engineer" />   
+  </a> 
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=26&pause=1000&color=2f81f7&center=true&vCenter=true&width=360&height=44&lines=Python%20Engineer;AI%20%7C%20DevOps" alt="Typing headlines" />
+  <svg viewBox="0 0 360 44" xmlns="http://www.w3.org/2000/svg" width="360" height="44" style="display: block; margin: 0 auto;">
+    <defs>
+      <linearGradient id="shimmer" x1="0%" y1="0%" x2="100%" y2="0%">
+        <stop offset="0%" style="stop-color:#2f81f7;stop-opacity:0.4" />
+        <stop offset="50%" style="stop-color:#2f81f7;stop-opacity:1" />
+        <stop offset="100%" style="stop-color:#2f81f7;stop-opacity:0.4" />
+        <animate attributeName="x1" values="0%;100%;0%" dur="4s" repeatCount="indefinite" />
+        <animate attributeName="x2" values="100%;200%;100%" dur="4s" repeatCount="indefinite" />
+      </linearGradient>
+    </defs>
+    <text x="180" y="28" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="26" font-weight="500" text-anchor="middle" fill="url(#shimmer)">
+      Python Engineer
+    </text>
+    <text x="180" y="42" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" text-anchor="middle" fill="#888888">
+      AI | DevOps
+    </text>
+  </svg>
 </p>
 
-### 🛠️ Tech Stack
+### Tech Stack
 
 <p align="left">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
@@ -23,7 +39,7 @@
   <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS" />
 </p>
 
-### 🔗 Connect With Me
+### Connect With Me
 
 <p align="left">
   <a href="https://www.linkedin.com/in/joaonc/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
